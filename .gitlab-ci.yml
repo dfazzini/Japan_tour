@@ -1,7 +1,8 @@
 pages:
   stage: deploy
   script:
-    - echo "pubblico la pagina"
+    - mkdir -p public
+    - cp index.html public/
   artifacts:
     paths:
       - public
