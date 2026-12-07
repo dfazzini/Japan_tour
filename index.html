@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giappone ottobre 2027 — itinerario del gruppo</title>
+<title>Giappone 2027 — itinerario del gruppo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -15,7 +15,7 @@
 :root{color-scheme:light dark;
  --bg:light-dark(#ffffff,#101418);--soft:light-dark(#f4f5f7,#181e24);--ink:light-dark(#14181d,#eef1f4);--mute:light-dark(#5b6570,#a3adb8);
  --line:light-dark(#dde1e6,#2a333c);--red:#d7262e;
- --dav:light-dark(#1d4ed8,#7aa2ff);--pie:light-dark(#c2185b,#ff7fae);--fog:light-dark(#138046,#5fd394)}
+ --dav:light-dark(#1d4ed8,#7aa2ff);--new:light-dark(#b25d00,#ffb057);--pie:light-dark(#c2185b,#ff7fae);--fog:light-dark(#138046,#5fd394)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -32,7 +32,7 @@ p{margin:0 0 12px;max-width:70ch}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .who{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
 .tag{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;border:2px solid currentColor;white-space:nowrap}
-.t-dav{color:var(--dav)}.t-pie{color:var(--pie)}.t-fog{color:var(--fog)}
+.t-dav{color:var(--dav)}.t-new{color:var(--new)}.t-pie{color:var(--pie)}.t-fog{color:var(--fog)}
 .nights{display:flex;margin:22px 0 0;border-radius:10px;overflow:hidden;font-size:14px;font-weight:700;color:#fff}
 .nights div{padding:9px 4px;font-size:13px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nights small{display:block;font-weight:400;opacity:.9;font-size:13px}
@@ -41,7 +41,7 @@ p{margin:0 0 12px;max-width:70ch}
 .scroll a:hover,.scroll a:focus-visible{background:var(--red);color:#fff;outline:none}
 @media(min-width:900px){.scroll{position:sticky;top:0;z-index:5}}
 .days{list-style:none;margin:0;padding:0}
-.day{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.day{display:grid;grid-template-columns:60px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
 .dn{font-weight:900;font-size:32px;line-height:1;color:var(--red)}
 .dd{font-size:14px;color:var(--mute);white-space:nowrap;margin-top:6px}
 .night{font-size:14px;font-weight:700;margin:0 0 6px;color:var(--mute)}
@@ -108,37 +108,108 @@ td.xup{color:var(--s0);font-weight:900}td.xdown{color:var(--s2);font-weight:900}
 @media(max-width:860px){.xtop{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.xday{grid-template-columns:minmax(0,1fr);gap:8px}.xnum{display:inline;font-size:26px}.xdt{display:inline;margin-left:10px}.xbadge{margin:0 0 0 10px}.xstrip{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){.xview{animation:xin .35s ease-out}@keyframes xin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+.mtabs a.lang{margin-left:auto;font-weight:700;color:var(--mute)}
+.mv{margin:10px 0 0;font-size:14px;color:var(--mute)}
+.mv summary{font-size:14px;font-weight:700;min-height:32px;color:var(--ink);cursor:pointer;display:list-item}
+.mv ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:3px}
+.mv li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.mv .r{color:var(--ink);font-weight:500}.mv .h{display:block;font-size:13px}
+.mv .t{white-space:nowrap;font-weight:700;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.mv .w{font-size:12px;font-weight:700;margin-left:6px}
+@media(max-width:600px){.mv li{grid-template-columns:minmax(0,1fr)}.mv .t{text-align:left}}
+.vsw{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 10px;padding:10px 12px;background:var(--soft);border-radius:12px}
+.vsw .vl{font-weight:700;font-size:14px;margin-right:4px}
+.vsw button{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 14px;border-radius:99px;border:2px solid var(--red);background:var(--bg);color:var(--red);cursor:pointer}
+.vsw button[aria-pressed=true]{background:var(--red);color:#fff}
+.vsw button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.vsw a{font-size:14px;color:var(--mute);margin-left:auto}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<nav class="mtabs" aria-label="Schede"><a href="#itinerario" id="tabItin">Itinerario del gruppo</a><a href="#davide" id="tabDiff">Cosa cambia per te</a></nav>
+<nav class="mtabs" aria-label="Schede"><a href="#itinerario" id="tabItin">Itinerario del gruppo</a><a href="#davide" id="tabDiff">Cosa cambia per te</a><a href="en.html" class="lang" lang="en">English</a></nav>
 <div id="viewItin">
 
 <header class="band">
  <div class="wrap hero">
   <div>
-   <h1>Giappone, <span style="white-space:nowrap">10–23 ottobre</span> 2027: un solo itinerario per tutto il gruppo</h1>
-   <p class="lead">Tre proposte unite in <b>13 notti</b>, sempre tutti nello stesso alloggio: Tokyo, Kanazawa, Takayama, la Valle di Kiso, Kyoto e Osaka. Dove i gusti non coincidono, il gruppo si divide <b>solo di giorno</b>, con al massimo un’attività per itinerario.</p>
+   <h1>Giappone 2027: un solo itinerario per tutto il gruppo</h1>
+   <p class="lead">Tre proposte unite in <b>13 notti</b>, sempre tutti nello stesso alloggio: Tokyo, la Valle di Kiso, Kanazawa, Takayama, Kyoto e Osaka. Dove i gusti non coincidono, il gruppo si divide <b>solo di giorno</b>, con al massimo un’attività per itinerario.</p>
    <ul class="who" aria-label="Itinerari di partenza">
     <li class="tag t-dav">Davide</li><li class="tag t-pie">Sara</li><li class="tag t-fog">Michele</li>
    </ul>
    <div class="nights" id="nights" aria-label="Notti per città"></div>
   </div>
-  <div class="fig" id="mapfig" role="img" aria-label="Mappa del percorso: Tokyo, Kanazawa, Shirakawa-go, Takayama, Matsumoto, Valle di Kiso, Kyoto, Nara, Osaka, con le gite in giornata da Tokyo a Nikko, Fuji e Kamakura"><svg id="map"></svg></div>
+  <div class="fig" id="mapfig" role="img" aria-label="Mappa del percorso: Tokyo, Matsumoto, Valle di Kiso, Kanazawa, Shirakawa-go, Takayama, Kyoto, Nara, Osaka, con le gite in giornata da Tokyo a Nikko, Fuji e Kamakura"><svg id="map"></svg></div>
  </div>
 </header>
 
 <nav class="scroll" aria-label="Sezioni">
- <a href="#giorni">Giorno per giorno</a><a href="#fuori">Cosa resta fuori</a><a href="#logistica">Logistica</a><a href="#osaka">Se si arriva a Osaka</a><a href="#decidere">Da decidere</a><a href="#metodo">Come ci siamo arrivati</a>
+ <a href="#giorni">Giorno per giorno</a><a href="#versioni">Versioni A, B, C e D</a><a href="#fuori">Cosa resta fuori</a><a href="#logistica">Logistica</a><a href="#osaka">Se si arriva a Osaka</a><a href="#decidere">Da decidere</a><a href="#metodo">Come ci siamo arrivati</a>
 </nav>
 
 <main>
 <section class="band" id="giorni">
  <div class="wrap">
   <h2>Giorno per giorno</h2>
-  <p>Le date seguono l’itinerario di Michele. Le righe colorate sono le attività in parallelo: ognuno sceglie quella che preferisce, e la sera ci si ritrova.</p>
+  <p>Le righe colorate sono le attività in parallelo: ognuno sceglie quella che preferisce, e la sera ci si ritrova. Sotto ogni giorno, aprendo <b>Spostamenti</b>, ci sono i tempi di viaggio stimati da un posto all’altro (indicativi, attese escluse).</p>
+  <div class="vsw" role="group" aria-label="Versione della parte centrale"><span class="vl">Versione:</span><button type="button" data-v="a" aria-pressed="true">A · prima Kanazawa</button><button type="button" data-v="b" aria-pressed="false">B · prima Takayama</button><button type="button" data-v="c" aria-pressed="false">C · senza Kiso e Takayama</button><button type="button" data-v="d" aria-pressed="false">D · Kanazawa → Takayama → Kiso</button><a href="#versioni">Confronto</a></div>
   <ol class="days" id="days"></ol>
+ </div>
+</section>
+
+<section class="band" id="versioni">
+ <div class="wrap">
+  <h2>Quattro versioni della parte centrale, da discutere</h2>
+  <p>A e B hanno 13 notti e differiscono solo nei giorni 7–9, per l’ordine tra Kanazawa e Takayama. C toglie Kiso e Takayama e ha 12 notti; D è la prima proposta, con Kiso dopo Takayama (entrambe in fondo). Il pulsante sopra il “Giorno per giorno” mostra il programma completo di ciascuna.</p>
+  <table class="stack">
+   <thead><tr><th>Giorno</th><th>A · prima Kanazawa</th><th>B · prima Takayama</th></tr></thead>
+   <tbody>
+    <tr><td>7</td><td><b>Notte a Kanazawa.</b> Kiso → Kanazawa via Nagoya e Tsuruga (~3h30–4h), arrivo verso le 13; Kenroku-en, castello, Higashi Chaya al tramonto</td><td><b>Notte a Takayama, ryokan con onsen.</b> Kiso → Takayama via Nagoya con il treno Hida (~3h30), arrivo verso le 13:30; centro storico e sake, sera in onsen</td></tr>
+    <tr><td>8</td><td><b>Notte a Takayama, ryokan con onsen.</b> Mattina a Kanazawa (Omicho, samurai); Shirakawa-go; bus per Takayama</td><td><b>Notte a Kanazawa.</b> Mercato del mattino a Takayama; Shirakawa-go; bus per Kanazawa, arrivo verso le 16; Higashi Chaya al tramonto</td></tr>
+    <tr><td>9</td><td><b>Notte a Kyoto.</b> Mercato di Takayama; Takayama → Kyoto (~3h), arrivo verso le 14; cerimonia del tè verso le 15:30, Fushimi Inari</td><td><b>Notte a Kyoto.</b> Kenroku-en all’apertura e Omicho; Kanazawa → Kyoto (~2h), arrivo verso le 13:30; cerimonia del tè verso le 15, Fushimi Inari</td></tr>
+    <tr><td>Treni e bus, giorni 5–9</td><td>~13 ore</td><td>~12 ore</td></tr>
+   </tbody>
+  </table>
+  <div class="cols" style="margin-top:22px">
+   <div><h3>A · prima Kanazawa</h3><ul class="plain"><li><b>Pro:</b> Kanazawa ha un pomeriggio intero più la mattina dopo, con il quartiere dei samurai.</li><li><b>Contro:</b> il giorno 9 ha ~3 ore di treno e si arriva a Kyoto verso le 14; Takayama si vede solo la sera e la mattina presto.</li><li><b>Valigie:</b> da Tokyo all’hotel di Kanazawa, poi da Kanazawa a Kyoto la mattina del giorno 8.</li></ul></div>
+   <div><h3>B · prima Takayama</h3><ul class="plain"><li><b>Pro:</b> un’ora di treno in meno, giorno 9 più tranquillo (Kanazawa → Kyoto è il collegamento più rapido), più tempo a Takayama e onsen subito dopo il Nakasendo.</li><li><b>Contro:</b> Kanazawa si riduce a una sera e una mattina; salta il quartiere dei samurai.</li><li><b>Valigie:</b> da Tokyo direttamente all’hotel di Kyoto (si viaggia con lo zaino dal giorno 5 all’8), oppure da Tokyo al ryokan di Takayama e da lì a Kyoto.</li></ul></div>
+  </div>
+  <p style="margin-top:14px"><b>Variante di B:</b> il giorno 5 si va a Kiso via Nagoya in Shinkansen (~2h45 invece di ~4h) e il castello di Matsumoto si visita il giorno 7 (Kiso → Matsumoto → Takayama, arrivo verso le 16). Si risparmia un’altra ora, ma il giorno 7 diventa lungo.</p>
+  <p><b>Prenotazioni di Michele:</b> in entrambe le versioni la villa di Kiso è la 5ª e 6ª notte; in A Kanazawa è la 7ª e Takayama l’8ª, in B il contrario.</p>
+  <h3 style="margin-top:30px;font-size:22px">C · senza Matsumoto, Kiso e Takayama (12 notti)</h3>
+  <p>Una notte in più a Tokyo e una a Kanazawa; da Kanazawa si va a Shirakawa-go e da lì direttamente a Kyoto. Notti: <b>Tokyo 5, Kanazawa 2, Kyoto 3, Osaka 2</b>. I giorni 1–4 sono uguali ad A e B.</p>
+  <table class="stack">
+   <thead><tr><th>Giorno</th><th>Notte</th><th>Programma</th></tr></thead>
+   <tbody>
+    <tr><td>5</td><td>Tokyo</td><td>Giornata a scelta: Tokyo libera (shopping a Shinjuku, quartieri a scelta) oppure la seconda gita, Nikko o Fuji</td></tr>
+    <tr><td>6</td><td>Kanazawa</td><td>Shinkansen per Kanazawa (2h30); Higashi Chaya, Omicho, Kenroku-en e castello</td></tr>
+    <tr><td>7</td><td>Kanazawa, ryokan con onsen</td><td>Kenroku-en all’alba, 21st Century Museum, quartiere dei samurai, facoltativo il tempio dei ninja; notte in ryokan</td></tr>
+    <tr><td>8</td><td>Kyoto</td><td>Shirakawa-go in giornata e treno per Kyoto (~3h30 dopo la visita), arrivo verso le 18:30; Fushimi Inari di sera</td></tr>
+    <tr><td>9–10</td><td>Kyoto</td><td>Higashiyama e Gion con la cerimonia del tè (Nijo facoltativo); Arashiyama, Kinkaku-ji e Ryoan-ji</td></tr>
+    <tr><td>11–13</td><td>Osaka</td><td>Nara e Osaka; Universal Studios; castello e partenza</td></tr>
+   </tbody>
+  </table>
+  <div class="cols" style="margin-top:18px">
+   <div><ul class="plain"><li><b>Pro:</b> molti meno spostamenti (circa 6 ore di treno e bus tra i giorni 5 e 8, contro 12–13), solo 4 alberghi invece di 6, una notte in meno da pagare, Kanazawa vista con calma e un giorno in più a Tokyo.</li><li><b>Valigie:</b> il giorno 8 si lasciano nei locker della stazione di Kanazawa, da dove partono e arrivano i bus per Shirakawa-go; si riprendono prima del treno per Kyoto.</li></ul></div>
+   <div><ul class="plain"><li><b>Contro:</b> saltano il Nakasendo e la villa di Kiso (di Michele, segnata come non rimborsabile), Takayama e Matsumoto (di Sara). Kyoto perde un giorno: Fushimi Inari si vede di sera e la gita a Ine no Funaya non ci sta più. Il giorno 8 è lungo.</li><li><b>La notte risparmiata:</b> si può aggiungere a Kyoto (4 notti) per riavere il giorno perso, con Ine no Funaya per tutti o un ritmo più tranquillo: il viaggio tornerebbe a 13 notti.</li></ul></div>
+  </div>
+  <h3 style="margin-top:30px;font-size:22px">D · Kanazawa → Takayama → Kiso (la prima proposta, 13 notti)</h3>
+  <p>Il percorso centrale originale: da Tokyo a Kanazawa, poi Shirakawa-go e Takayama, Matsumoto lungo la strada per Kiso, e da Kiso a Kyoto. Notti: <b>Tokyo 4, Kanazawa 1, Takayama 1, Kiso 2, Kyoto 3, Osaka 2</b>. I giorni 1–4 e 10–14 sono uguali ad A.</p>
+  <table class="stack">
+   <thead><tr><th>Giorno</th><th>Notte</th><th>Programma</th></tr></thead>
+   <tbody>
+    <tr><td>5</td><td>Kanazawa</td><td>Shinkansen per Kanazawa (2h30), arrivo verso le 10:30; Higashi Chaya, Omicho, Kenroku-en, castello, quartiere dei samurai</td></tr>
+    <tr><td>6</td><td>Takayama, ryokan con onsen</td><td>Bus per Shirakawa-go, visita, bus per Takayama; onsen e manzo di Hida</td></tr>
+    <tr><td>7</td><td>Valle di Kiso</td><td>Mercato e centro di Takayama; bus per Matsumoto (~2h30) e castello; treno per Kiso</td></tr>
+    <tr><td>8</td><td>Valle di Kiso</td><td>Nakasendo da Magome a Tsumago</td></tr>
+    <tr><td>9</td><td>Kyoto</td><td>Kiso → Kyoto via Nagoya (~2h30), arrivo verso le 13; cerimonia del tè verso le 15, Fushimi Inari al tramonto</td></tr>
+   </tbody>
+  </table>
+  <div class="cols" style="margin-top:18px">
+   <div><ul class="plain"><li><b>Pro:</b> Kanazawa ha quasi un giorno intero; il giorno 9 è il più corto per arrivare a Kyoto (~2h30); la villa di Kiso resta alla 7ª e 8ª notte, come nel foglio di Michele, quindi le sue prenotazioni cambiano solo per la notte a Takayama. Treni e bus nei giorni 5–9: circa 11 ore.</li><li><b>Valigie:</b> da Tokyo direttamente all’hotel di Kyoto; dal giorno 5 all’8 si viaggia con lo zaino.</li></ul></div>
+   <div><ul class="plain"><li><b>Contro:</b> il giorno 7 è il più pesante, con circa 5 ore tra Takayama, Matsumoto e Kiso; il Nakasendo arriva dopo quattro giorni di spostamenti.</li></ul></div>
+  </div>
  </div>
 </section>
 
@@ -149,16 +220,16 @@ td.xup{color:var(--s0);font-weight:900}td.xdown{color:var(--s2);font-weight:900}
    <ul class="plain">
     <li><span class="ok-dav">Davide:</span> Hakone (l’onsen si fa a Takayama), Uji come giornata intera, Shimokitazawa, la quinta notte a Tokyo e la quarta a Kyoto. Chi va a Kamakura il giorno 3 rinuncia a Shibuya Sky.</li>
     <li><span class="ok-pie">Sara:</span> la notte a Kawaguchiko (il Fuji diventa una gita in giornata), la seconda notte a Takayama e la terza a Osaka.</li>
-    <li><span class="ok-fog">Michele:</span> la seconda notte a Kanazawa, sostituita da Takayama. È l’unica prenotazione di Michele che cambia (notte del 15 ottobre).</li>
+    <li><span class="ok-fog">Michele:</span> la seconda notte a Kanazawa, sostituita da Takayama. Cambia anche l’ordine: la villa nella Valle di Kiso passa alla 5ª e 6ª notte, Kanazawa alla 7ª e Takayama all’8ª.</li>
    </ul>
   </div>
   <div id="logistica">
    <h2>Logistica per 8 persone</h2>
    <ul class="plain">
-    <li><b>Valigie:</b> spedirle con il takkyubin dall’hotel di Tokyo a quello di Kyoto il 13 ottobre, chiedendo all’hotel di Kyoto di tenerle fino al 18. Dal giorno 5 all’8 si viaggia con lo zaino: a Shirakawa-go il deposito bagagli è piccolo.</li>
+    <li><b>Valigie:</b> spedirle con il takkyubin dall’hotel di Tokyo a quello di Kanazawa la sera del giorno 4 (si va a Kiso con lo zaino), poi da Kanazawa a Kyoto la mattina del giorno 8 (si va a Shirakawa-go e Takayama con lo zaino: a Shirakawa-go il deposito bagagli è piccolo).</li>
     <li><b>Autobus:</b> i posti Kanazawa → Shirakawa-go → Takayama vanno prenotati per tutti e 8 appena aprono le vendite, circa un mese prima.</li>
     <li><b>Ristoranti:</b> molti locali piccoli non hanno tavoli da 8; per le cene a tema (Luida’s Bar) e la cerimonia del tè serve prenotare.</li>
-    <li><b>Calendario:</b> l’11 ottobre è festa nazionale (Giornata dello sport), con più folla ad Asakusa: meglio arrivare all’alba. Kamakura ed Enoshima cadono di martedì, quando l’Enoden è meno affollato; il Nakasendo cade di domenica.</li>
+    <li><b>Calendario:</b> quando le date saranno fissate, conviene controllare le festività giapponesi (più folla e treni pieni) e i giorni di chiusura dei musei. Kamakura ed Enoshima e il Nakasendo sono meno affollati nei giorni feriali.</li>
    </ul>
   </div>
  </div>
@@ -180,9 +251,11 @@ td.xup{color:var(--s0);font-weight:900}td.xdown{color:var(--s2);font-weight:900}
   <h2>Da decidere insieme</h2>
   <ul class="check">
    <li><b>Senso del viaggio</b>, in base al prezzo dei voli: arrivo a Tokyo e partenza da Osaka, o il contrario. In entrambi i casi conviene un volo <i>open jaw</i>.</li>
-   <li><b>Takayama o seconda notte a Kanazawa.</b> Con due notti a Kanazawa si fa Shirakawa-go in giornata e si saltano Takayama e Matsumoto; il trasferimento a Kiso passa da Nagoya (circa 4 ore).</li>
-   <li><b>Giorno 7</b>, il più lungo: circa 5 ore di autobus e treno tra Takayama, Matsumoto e Kiso. Se pesa, si rinuncia alla visita del castello di Matsumoto.</li>
-   <li><b>Villa nella Valle di Kiso:</b> verificare quanto dista da Magome e Tsumago, per organizzare il giorno 8.</li>
+   <li><b>Takayama o seconda notte a Kanazawa.</b> Con due notti a Kanazawa si fa Shirakawa-go in giornata, si salta Takayama e da Kanazawa si va direttamente a Kyoto (circa 2 ore).</li>
+   <li><b>Giorni di trasferimento:</b> i giorni 5, 7 e 9 hanno 3–4 ore di treno ciascuno. Se il giorno 5 pesa, si salta il castello di Matsumoto e si va a Kiso via Nagoya in Shinkansen (circa 3 ore).</li>
+   <li><b>Villa nella Valle di Kiso:</b> con il nuovo ordine passa alla 5ª e 6ª notte. Nel foglio di Michele era indicata come non rimborsabile: se è già prenotata, verificare che le date si possano cambiare. Verificare anche quanto dista da Magome e Tsumago, per organizzare il giorno 6.</li>
+   <li><b>Ine no Funaya per tutti?</b> Oggi è una gita a scelta il giorno 10. Per farla tutti insieme senza togliere niente serve una 14ª notte a Kyoto (i vincoli lo consentono): il rientro e le notti di Osaka slitterebbero di un giorno.</li>
+   <li><b>Versione A, B, C o D della parte centrale</b> (Kiso subito dopo Tokyo con Kanazawa o Takayama prima, senza Kiso e Takayama, oppure Kiso dopo Takayama): vedi il confronto sopra.</li>
    <li><b>Gruppi delle giornate in parallelo</b>, soprattutto il giorno 4 (Fuji o Nikko): chi va dove, per prenotare treni e attività.</li>
   </ul>
  </div>
@@ -209,7 +282,7 @@ td.xup{color:var(--s0);font-weight:900}td.xdown{color:var(--s2);font-weight:900}
 <div id="viewDiff" hidden>
 <section class="band" style="padding-bottom:0"><div class="wrap">
  <h1>Cosa cambia rispetto al tuo itinerario</h1>
- <p>Scegli l’itinerario da cui sei partito: per ogni giorno vedi com’era e com’è nell’itinerario unico del gruppo (10–23 ottobre, arrivo a Tokyo e partenza da Osaka).</p>
+ <p>Scegli l’itinerario da cui sei partito: per ogni giorno vedi com’era e com’è nell’itinerario unico del gruppo (arrivo a Tokyo e partenza da Osaka). Il confronto usa la versione A della parte centrale.</p>
  <nav class="xtabs" aria-label="Itinerario di partenza"><a href="#davide" style="--k:var(--dav)">Davide</a><a href="#sara" style="--k:var(--pie)">Sara</a><a href="#michele" style="--k:var(--fog)">Michele</a></nav>
 </div></section>
 <section class="band" id="xmain" aria-live="polite"></section>
@@ -218,33 +291,49 @@ td.xup{color:var(--s0);font-weight:900}td.xdown{color:var(--s2);font-weight:900}
 
 <script>
 {
-const W={dav:['Davide','t-dav','--dav'],pie:['Sara','t-pie','--pie'],fog:['Michele','t-fog','--fog']};
+const W={dav:['Davide','t-dav','--dav'],pie:['Sara','t-pie','--pie'],fog:['Michele','t-fog','--fog'],new:['Nuova proposta','t-new','--new']};
 const DAYS=[
- [1,'dom 10 ott','Tokyo','Arrivo. Shinjuku: Tocho al tramonto, Kabukicho, cena a Omoide Yokocho',[[null,'dav','Facoltativo: ARTNIA, il caffè ufficiale Square Enix']]],
- [2,'lun 11 ott','Tokyo','Asakusa all’alba, Ueno e il Tokyo National Museum (il lunedì festivo è aperto), Ginza e Ginza Sony Park, Akihabara',[['Sera','pie','Tokyo Tower illuminata'],['Sera','dav','Cena alla Luida’s Bar di Dragon Quest']]],
- [3,'mar 12 ott','Tokyo','Meiji Jingu al mattino',[['Dalla tarda mattina','pie','Harajuku, Omotesando, Shibuya e Shibuya Sky al tramonto'],['Dalla tarda mattina','dav','Kamakura ed Enoshima con il trenino Enoden lungo il mare, tramonto a Enoshima e rientro a Shinjuku in serata']]],
- [4,'mer 13 ott','Tokyo','Gita in giornata a scelta. Michele proponeva le due gite in alternativa: chi lo segue sceglie l’una o l’altra',[['Gita','pie','Fuji, lago Kawaguchiko e pagoda Chureito'],['Gita','dav','Nikko: santuari dei Tokugawa, cascate Kegon, lago Chuzenji']]],
- [5,'gio 14 ott','Kanazawa','Shinkansen Tokyo → Kanazawa (2h30). Higashi Chaya, mercato Omicho, Kenroku-en, castello, quartiere dei samurai',[]],
- [6,'ven 15 ott','Takayama · ryokan con onsen','Bus per Shirakawa-go (75 min), visita del villaggio, bus per Takayama (50 min). Sera in onsen, cena con manzo di Hida',[]],
- [7,'sab 16 ott','Valle di Kiso','Mercato del mattino e centro storico di Takayama, assaggi di sake; bus per Matsumoto (~2h30) e castello di Matsumoto; treno per la Valle di Kiso',[]],
- [8,'dom 17 ott','Valle di Kiso','Nakasendo a piedi da Magome a Tsumago (8 km, 2h30–3h30); pomeriggio di riposo in villa',[[null,null,'Chi non cammina va in autobus da un villaggio all’altro']]],
- [9,'lun 18 ott','Kyoto','Treno per Kyoto via Nagoya (~2h30). Fushimi Inari al tramonto',[]],
- [10,'mar 19 ott','Kyoto','Kiyomizu-dera all’apertura, Sannenzaka e Ninenzaka, Gion; sera a Pontocho',[['Pomeriggio','pie','Cerimonia del tè a Gion'],['Pomeriggio','dav','Castello Nijo']]],
- [11,'mer 20 ott','Kyoto','Arashiyama presto: bambù e Tenryu-ji; Kinkaku-ji e Ryoan-ji nel pomeriggio',[]],
- [12,'gio 21 ott','Osaka','Nara: cervi, Todai-ji, Kasuga Taisha; treno per Osaka (40 min); sera a Dotonbori e Shinsaibashi',[['Mattina presto','dav','Facoltativo: Uji e il Byodo-in prima di Nara']]],
- [13,'ven 22 ott','Osaka','Universal Studios',[]],
- [14,'sab 23 ott','—','Castello di Osaka; aeroporto di Kansai',[['Prima del volo','pie','Shopping a Shinsaibashi'],['Prima del volo','dav','Mercato Kuromon e Den Den Town']]]
+ [1,'','Tokyo','Arrivo. Shinjuku: Tocho al tramonto, Kabukicho, cena a Omoide Yokocho',[[null,'dav','Facoltativo: ARTNIA, il caffè ufficiale Square Enix']]],
+ [2,'','Tokyo','Asakusa all’alba, Ueno e il Tokyo National Museum (chiuso il lunedì), Ginza e Ginza Sony Park, Akihabara',[['Sera','pie','Tokyo Tower illuminata'],['Sera','dav','Cena alla Luida’s Bar di Dragon Quest']]],
+ [3,'','Tokyo','Meiji Jingu al mattino',[['Dalla tarda mattina','pie','Harajuku, Omotesando, Shibuya e Shibuya Sky al tramonto'],['Dalla tarda mattina','dav','Kamakura ed Enoshima con il trenino Enoden lungo il mare, tramonto a Enoshima e rientro a Shinjuku in serata']]],
+ [4,'','Tokyo','Gita in giornata a scelta. Michele proponeva le due gite in alternativa: chi lo segue sceglie l’una o l’altra',[['Gita','pie','Fuji, lago Kawaguchiko e pagoda Chureito'],['Gita','dav','Nikko: santuari dei Tokugawa, cascate Kegon, lago Chuzenji']]],
+ [5,'','Valle di Kiso','Treno Azusa da Shinjuku a Matsumoto (~2h40) e castello di Matsumoto; treno per la Valle di Kiso (~1h15), sera in villa',[]],
+ [6,'','Valle di Kiso','Nakasendo a piedi da Magome a Tsumago (8 km, 2h30–3h30); pomeriggio di riposo in villa',[[null,null,'Chi non cammina va in autobus da un villaggio all’altro']]],
+ [7,'','Kanazawa','Treno per Kanazawa via Nagoya e Tsuruga (~3h30–4h), arrivo verso le 13. Kenroku-en, castello, Higashi Chaya e Kazuemachi al tramonto',[]],
+ [8,'','Takayama · ryokan con onsen','Mattina a Kanazawa: mercato Omicho e quartiere dei samurai. Bus per Shirakawa-go (75 min), visita del villaggio, bus per Takayama (50 min). Sera in onsen, cena con manzo di Hida',[]],
+ [9,'','Kyoto','Mercato del mattino e centro storico di Takayama, assaggi di sake; treno per Kyoto via Nagoya (~3h), arrivo verso le 14. Cerimonia del tè a Gion tutti insieme (~1 ora, verso le 15:30), poi Fushimi Inari al tramonto',[]],
+ [10,'','Kyoto','Kiyomizu-dera all’apertura, Sannenzaka e Ninenzaka, Gion; sera a Pontocho',[['Pomeriggio','dav','Castello Nijo: residenza degli shogun e “pavimenti usignolo” (ultimo ingresso alle 16). Aperto a chiunque voglia'],['Tutto il giorno','new','Ine no Funaya, il villaggio dei pescatori con le case-barca sulla baia, e Amanohashidate: gita organizzata da Kyoto (~9 ore, giro in battello nella baia 1.200 ¥), rientro verso le 18 per Pontocho con gli altri. Kiyomizu-dera si recupera all’alba del giorno 11 (apre alle 6)']]],
+ [11,'','Kyoto','Arashiyama presto: bambù e Tenryu-ji; Kinkaku-ji e Ryoan-ji nel pomeriggio',[]],
+ [12,'','Osaka','Nara: cervi, Todai-ji, Kasuga Taisha; treno per Osaka (40 min); sera a Dotonbori e Shinsaibashi',[['Mattina presto','dav','Facoltativo: Uji e il Byodo-in prima di Nara']]],
+ [13,'','Osaka','Universal Studios',[]],
+ [14,'','—','Castello di Osaka; aeroporto di Kansai',[['Prima del volo','pie','Shopping a Shinsaibashi'],['Prima del volo','dav','Mercato Kuromon e Den Den Town']]]
 ];
+const MV={"1": [["Aeroporto → Shinjuku", "Narita Express o bus da Narita; treno o bus da Haneda", "~1h30 da Narita, ~45 min da Haneda"], ["Tocho → Kabukicho e Omoide Yokocho", "a piedi", "~15 min"], ["Tocho → ARTNIA", "metro linea Oedo fino a Higashi-Shinjuku", "~10 min", "dav"]], "2": [["Shinjuku → Asakusa", "metro", "~35 min"], ["Asakusa → Ueno", "metro linea Ginza", "~5 min"], ["Ueno → Ginza", "metro linea Ginza", "~12 min"], ["Ginza → Akihabara", "metro linea Hibiya", "~10 min"], ["Akihabara → Tokyo Tower", "treno JR fino a Hamamatsucho e a piedi", "~30 min", "pie"], ["Rientro a Shinjuku", "treno JR", "~20–30 min"]], "3": [["Shinjuku → Meiji Jingu (Harajuku)", "treno JR Yamanote", "~5 min"], ["Harajuku → Omotesando → Shibuya", "a piedi", "~20 min", "pie"], ["Shibuya → Shinjuku", "treno JR Yamanote", "~7 min", "pie"], ["Shinjuku → Fujisawa", "treno Odakyu", "~1 h", "dav"], ["Fujisawa → Kamakura → Hase → Kamakurakokomae → Enoshima", "trenino Enoden", "~35 min + soste", "dav"], ["Katase-Enoshima → Shinjuku", "treno Odakyu", "~1h10", "dav"]], "4": [["Shinjuku → Kawaguchiko", "autobus autostradale o treno Fuji Excursion", "~2 h", "pie"], ["Kawaguchiko → pagoda Chureito", "treno Fujikyu fino a Shimoyoshida e 400 gradini", "~30 min", "pie"], ["Shinjuku → Asakusa → Nikko", "metro, poi treno Tobu Limited Express", "~2h30", "dav"], ["Nikko → cascate Kegon e lago Chuzenji", "autobus", "~50 min", "dav"], ["Rientro a Shinjuku", "stesso percorso", "~2–2h30"]], "5": [["Shinjuku → Matsumoto", "treno Azusa (JR Chuo)", "~2h40"], ["Stazione → castello di Matsumoto", "a piedi", "~15 min"], ["Matsumoto → Valle di Kiso (Nagiso o Nakatsugawa)", "treno JR Shinano, poi autobus o taxi per la villa", "~1h15–1h45"]], "6": [["Villa → Magome", "autobus o taxi (dipende dalla posizione della villa)", "~30 min"], ["Magome → Tsumago", "a piedi sul Nakasendo, 8 km", "~2h30–3h30"], ["Tsumago → villa", "autobus o taxi", "~20–30 min"]], "7": [["Valle di Kiso → Nagoya", "treno JR Shinano da Nakatsugawa", "~1 h (più il tratto fino alla stazione)"], ["Nagoya → Tsuruga → Kanazawa", "treno Shirasagi, poi Shinkansen Hokuriku", "~2h30"], ["Stazione → Kenroku-en → castello → Higashi Chaya", "autobus o a piedi", "~10–15 min a tratta"]], "8": [["Hotel → mercato Omicho → Nagamachi", "a piedi o autobus", "~15 min"], ["Kanazawa → Shirakawa-go", "autobus autostradale", "~1h15"], ["Shirakawa-go → Takayama", "autobus autostradale", "~50 min"]], "9": [["Ryokan → mercato del mattino e centro di Takayama", "a piedi", "~10 min"], ["Takayama → Nagoya", "treno Hida", "~2h20"], ["Nagoya → Kyoto", "Shinkansen", "~35 min"], ["Stazione di Kyoto → Gion", "autobus o taxi", "~20 min"], ["Gion → Fushimi Inari", "treno Keihan", "~15 min"]], "10": [["Stazione di Kyoto → Kiyomizu-dera", "autobus o taxi", "~20 min"], ["Kiyomizu → Sannenzaka e Ninenzaka → Gion", "a piedi", "~30 min con le soste"], ["Gion → castello Nijo", "metro linea Tozai", "~20 min", "dav"], ["Gion → Pontocho", "a piedi", "~10 min"], ["Kyoto → Ine no Funaya e Amanohashidate", "gita organizzata in autobus", "~2h30 all’andata, ~2h30 al ritorno", "new"]], "11": [["Stazione di Kyoto → Arashiyama", "treno JR Sagano", "~15 min"], ["Arashiyama → Kinkaku-ji", "autobus o taxi", "~35 min (taxi ~20 min)"], ["Kinkaku-ji → Ryoan-ji", "a piedi", "~20 min"], ["Ryoan-ji → centro di Kyoto", "autobus", "~40 min"]], "12": [["Kyoto → Uji → Nara", "treno JR Nara", "~25 min + ~40 min", "dav"], ["Kyoto → Nara", "treno Kintetsu", "~40 min"], ["Stazione → Todai-ji → Kasuga Taisha", "a piedi nel parco", "~20 min a tratta"], ["Nara → Osaka Namba", "treno Kintetsu", "~40 min"], ["Namba → Dotonbori e Shinsaibashi", "a piedi", "~5–10 min"]], "13": [["Namba → Universal Studios", "treno JR via Nishikujo", "~30 min"]], "14": [["Namba → castello di Osaka", "metro", "~20 min"], ["Castello → Shinsaibashi o Kuromon e Den Den Town", "metro", "~15–20 min"], ["Namba → aeroporto di Kansai", "treno Nankai Rapi:t", "~40 min"]]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('days').innerHTML=DAYS.map(([n,d,night,tog,par])=>`<li class="day"><div><div class="dn">${n}</div><div class="dd">${esc(d)}</div></div><div>
+let VER='a';
+const DB={"7": [7, "", "Takayama · ryokan con onsen", "Treno per Takayama via Nagoya (~3h30), arrivo verso le 13:30. Centro storico (Sanmachi) e assaggi di sake; sera in onsen, cena con manzo di Hida", []], "8": [8, "", "Kanazawa", "Mercato del mattino di Takayama; bus per Shirakawa-go (50 min), visita del villaggio, bus per Kanazawa (75 min), arrivo verso le 16. Higashi Chaya e Kazuemachi al tramonto", []], "9": [9, "", "Kyoto", "Mattina a Kanazawa: Kenroku-en all’apertura e mercato Omicho. Treno per Kyoto via Tsuruga (~2h), arrivo verso le 13:30. Cerimonia del tè a Gion tutti insieme (verso le 15), poi Fushimi Inari al tramonto", []]};
+const MVB={"7": [["Valle di Kiso → Nagoya", "treno JR Shinano da Nakatsugawa", "~1 h (più il tratto fino alla stazione)"], ["Nagoya → Takayama", "treno Hida", "~2h20"], ["Stazione → centro storico", "a piedi", "~10 min"]], "8": [["Ryokan → mercato del mattino", "a piedi", "~10 min"], ["Takayama → Shirakawa-go", "autobus autostradale", "~50 min"], ["Shirakawa-go → Kanazawa", "autobus autostradale", "~1h15"], ["Stazione → Higashi Chaya", "autobus", "~10 min"]], "9": [["Hotel → Kenroku-en → Omicho", "autobus o a piedi", "~15 min a tratta"], ["Kanazawa → Tsuruga → Kyoto", "Shinkansen Hokuriku, poi treno Thunderbird", "~2 h"], ["Stazione di Kyoto → Gion", "autobus o taxi", "~20 min"], ["Gion → Fushimi Inari", "treno Keihan", "~15 min"]]};
+const DC=[[5, "", "Tokyo", "Giornata a scelta a Tokyo", [["Tutto il giorno", "pie", "Tokyo libera: shopping a Shinjuku e quartieri a scelta"], ["Tutto il giorno", "fog", "La seconda gita in giornata: Nikko o Fuji, quella non fatta il giorno 4"]]], [6, "", "Kanazawa", "Shinkansen Tokyo → Kanazawa (2h30). Higashi Chaya, mercato Omicho, Kenroku-en e castello; sera a Kazuemachi", []], [7, "", "Kanazawa · ryokan con onsen", "Kenroku-en all’alba, 21st Century Museum, quartiere dei samurai Nagamachi; notte in ryokan con onsen, a Kanazawa o a Yuwaku Onsen (40 min di bus)", [["Pomeriggio", "dav", "Myoryu-ji, il “tempio dei ninja” (visita guidata su prenotazione)"]]], [8, "", "Kyoto", "Valigie nei locker della stazione di Kanazawa; bus per Shirakawa-go (75 min) e visita del villaggio; bus di ritorno a Kanazawa, ritiro valigie e treno per Kyoto, arrivo verso le 18:30. Fushimi Inari di sera (aperto 24 ore)", []], [9, "", "Kyoto", "Kiyomizu-dera all’apertura, Sannenzaka e Ninenzaka, Gion; cerimonia del tè a Gion tutti insieme nel pomeriggio; sera a Pontocho", [["Tarda mattina", "dav", "Castello Nijo, poi si raggiungono gli altri per la cerimonia del tè"]]], [10, "", "Kyoto", "Arashiyama presto: bambù e Tenryu-ji; Kinkaku-ji e Ryoan-ji nel pomeriggio", []], [11, "", "Osaka", "Nara: cervi, Todai-ji, Kasuga Taisha; treno per Osaka (40 min); sera a Dotonbori e Shinsaibashi", [["Mattina presto", "dav", "Facoltativo: Uji e il Byodo-in prima di Nara"]]], [12, "", "Osaka", "Universal Studios", []], [13, "", "—", "Castello di Osaka; aeroporto di Kansai", [["Prima del volo", "pie", "Shopping a Shinsaibashi"], ["Prima del volo", "dav", "Mercato Kuromon e Den Den Town"]]]];
+const MVC={"5": [["Shinjuku → Nikko o Kawaguchiko", "treno o autobus, come il giorno 4", "~2–2h30 a tratta", "fog"]], "6": [["Shinjuku → stazione di Tokyo", "treno JR Chuo", "~15 min"], ["Tokyo → Kanazawa", "Shinkansen Kagayaki", "~2h30"], ["Stazione → Higashi Chaya → Omicho → Kenroku-en", "autobus o a piedi", "~10–15 min a tratta"]], "7": [["Hotel → Kenroku-en → 21st Century Museum → Nagamachi", "a piedi", "~15 min a tratta"], ["Nagamachi → Myoryu-ji", "a piedi", "~15 min", "dav"], ["Kanazawa → Yuwaku Onsen (se si dorme lì)", "autobus linea 12", "~45 min"]], "8": [["Stazione di Kanazawa → Shirakawa-go", "autobus autostradale", "~1h15"], ["Shirakawa-go → stazione di Kanazawa", "autobus autostradale", "~1h15"], ["Kanazawa → Tsuruga → Kyoto", "Shinkansen Hokuriku, poi treno Thunderbird", "~2 h"], ["Stazione di Kyoto → Fushimi Inari", "treno JR Nara", "~5 min"]], "9": [["Stazione di Kyoto → Kiyomizu-dera", "autobus o taxi", "~20 min"], ["Kiyomizu → Sannenzaka e Ninenzaka → Gion", "a piedi", "~30 min con le soste"], ["Gion → castello Nijo → Gion", "metro linea Tozai", "~15 min a tratta", "dav"], ["Gion → Pontocho", "a piedi", "~10 min"]]};
+MVC[10]=MV[11];MVC[11]=MV[12];MVC[12]=MV[13];MVC[13]=MV[14];
+const DD={"5": [5, "", "Kanazawa", "Shinkansen Tokyo → Kanazawa (2h30). Higashi Chaya, mercato Omicho, Kenroku-en, castello, quartiere dei samurai", []], "6": [6, "", "Takayama · ryokan con onsen", "Bus per Shirakawa-go (75 min), visita del villaggio, bus per Takayama (50 min). Sera in onsen, cena con manzo di Hida", []], "7": [7, "", "Valle di Kiso", "Mercato del mattino e centro storico di Takayama, assaggi di sake; bus per Matsumoto (~2h30) e castello di Matsumoto; treno per la Valle di Kiso", []], "8": [8, "", "Valle di Kiso", "Nakasendo a piedi da Magome a Tsumago (8 km, 2h30–3h30); pomeriggio di riposo in villa", [[null, null, "Chi non cammina va in autobus da un villaggio all’altro"]]], "9": [9, "", "Kyoto", "Treno per Kyoto via Nagoya (~2h30), arrivo verso le 13. Cerimonia del tè a Gion tutti insieme (~1 ora, verso le 15), poi Fushimi Inari al tramonto", []]};
+const MVD={"5": [["Shinjuku → stazione di Tokyo", "treno JR Chuo", "~15 min"], ["Tokyo → Kanazawa", "Shinkansen Kagayaki", "~2h30"], ["Stazione → Higashi Chaya → Omicho → Kenroku-en", "autobus o a piedi", "~10–15 min a tratta"], ["Kenroku-en → castello → Nagamachi", "a piedi", "~15 min"]], "6": [["Kanazawa → Shirakawa-go", "autobus autostradale", "~1h15"], ["Shirakawa-go → Takayama", "autobus autostradale", "~50 min"]], "7": [["Stazione → mercato del mattino e centro di Takayama", "a piedi", "~10 min"], ["Takayama → Matsumoto", "autobus", "~2h30"], ["Autostazione → castello di Matsumoto", "a piedi", "~15 min"], ["Matsumoto → Valle di Kiso (Nagiso o Nakatsugawa)", "treno JR Shinano, poi autobus o taxi per la villa", "~1h15–1h45"]], "8": [["Villa → Magome", "autobus o taxi (dipende dalla posizione della villa)", "~30 min"], ["Magome → Tsumago", "a piedi sul Nakasendo, 8 km", "~2h30–3h30"], ["Tsumago → villa", "autobus o taxi", "~20–30 min"]], "9": [["Valle di Kiso → Nagoya", "treno JR Shinano da Nakatsugawa", "~1 h (più il tratto fino alla stazione)"], ["Nagoya → Kyoto", "Shinkansen", "~35 min"], ["Stazione di Kyoto → Gion", "autobus o taxi", "~20 min"], ["Gion → Fushimi Inari", "treno Keihan", "~15 min"]]};
+const mvOf=n=>VER==='d'?(MVD[n]||MV[n]||[]):VER==='c'?((n<5?MV[n]:MVC[n])||[]):((VER==='b'&&MVB[n])||MV[n]||[]);
+const renderDays=()=>{document.getElementById('days').innerHTML=(VER==='c'?DAYS.slice(0,4).concat(DC):DAYS.map(r=>(VER==='b'&&DB[r[0]])||(VER==='d'&&DD[r[0]])||r)).map(([n,d,night,tog,par])=>`<li class="day"><div><div class="dn">${n}</div><div class="dd">${esc(d)}</div></div><div>
  <p class="night">Notte: <b>${esc(night)}</b></p><p class="tog">${esc(tog)}</p>
  ${par.length?`<ul class="par">${par.map(([w,k,t])=>k?`<li style="--c:var(${W[k][2]})">${w?`<span class="lab">${esc(w)}:</span>`:''}${esc(t)}<span class="tag ${W[k][1]}">${W[k][0]}</span></li>`:`<li class="note">${esc(t)}</li>`).join('')}</ul>`:''}
-</div></li>`).join('');
+${mvOf(n).length?`<details class="mv"><summary>Spostamenti · ${mvOf(n).length}</summary><ul>${mvOf(n).map(([r,h,t,w])=>`<li><span><span class="r">${esc(r)}</span>${w?`<span class="w t-${w}">${W[w==='pie'?'pie':w==='dav'?'dav':w][0]}</span>`:''}<span class="h">${esc(h)}</span></span><span class="t">${esc(t)}</span></li>`).join('')}</ul></details>`:''}
+</div></li>`).join('');};
+renderDays();
 
-const NI=[['Tokyo',4,'#d7262e'],['Kanazawa',1,'#0e7c6b'],['Takayama',1,'#8a5a2b'],['Kiso',2,'#3f6b52'],['Kyoto',3,'#7b3f6b'],['Osaka',2,'#b57709']];
-document.getElementById('nights').innerHTML=NI.map(([c,n,col])=>`<div style="flex:${n} 1 78px;background:${col}">${c}<small>${n} ${n>1?'notti':'notte'}</small></div>`).join('');
+const NIA=[['Tokyo',4,'#d7262e'],['Kiso',2,'#3f6b52'],['Kanazawa',1,'#0e7c6b'],['Takayama',1,'#8a5a2b'],['Kyoto',3,'#7b3f6b'],['Osaka',2,'#b57709']];
+const NIB=[NIA[0],NIA[1],NIA[3],NIA[2],NIA[4],NIA[5]];
+const NID=[NIA[0],NIA[2],NIA[3],NIA[1],NIA[4],NIA[5]];
+const NIC=[['Tokyo',5,'#d7262e'],NIA[2].slice(0,1).concat([2,NIA[2][2]]),NIA[4],NIA[5]];
+const renderNI=()=>{document.getElementById('nights').innerHTML=(VER==='b'?NIB:VER==='c'?NIC:VER==='d'?NID:NIA).map(([c,n,col])=>`<div style="flex:${n} 1 78px;background:${col}">${c}<small>${n} ${n>1?'notti':'notte'}</small></div>`).join('');};
+renderNI();
 
-const REV=[['1–2','Osaka','Arrivo, Dotonbori e castello; Universal Studios'],['3–5','Kyoto','Nara sulla strada da Osaka; Higashiyama e Gion; Arashiyama e Kinkaku-ji, Fushimi Inari al tramonto'],['6–7','Valle di Kiso','Treno via Nagoya; Nakasendo da Magome a Tsumago'],['8','Takayama','Treno per Matsumoto e castello, bus per Takayama; onsen'],['9','Kanazawa','Mercato del mattino a Takayama, Shirakawa-go, bus per Kanazawa'],['10–13','Tokyo','Kenroku-en la mattina e Shinkansen per Tokyo; tre giorni di città e la gita del giorno a scelta'],['14','—','Partenza da Tokyo']];
+const REV=[['1–2','Osaka','Arrivo, Dotonbori e castello; Universal Studios'],['3–5','Kyoto','Nara sulla strada da Osaka; Higashiyama e Gion; Arashiyama e Kinkaku-ji, Fushimi Inari al tramonto'],['6','Takayama','Treno per Takayama via Nagoya (~3h); onsen'],['7','Kanazawa','Mercato del mattino a Takayama, Shirakawa-go, bus per Kanazawa'],['8–9','Valle di Kiso','Mattina a Kanazawa e treno per Kiso via Tsuruga e Nagoya (~3h30–4h); Nakasendo da Magome a Tsumago'],['10–13','Tokyo','Treno per Matsumoto e castello, poi Shinjuku; tre giorni di città e la gita del giorno a scelta'],['14','—','Partenza da Tokyo']];
 document.getElementById('rev').innerHTML=REV.map(r=>`<tr>${r.map((x,i)=>`<td${i<2?' style="white-space:nowrap"':''}>${esc(x)}</td>`).join('')}</tr>`).join('');
 
 const NT=[['Tokyo',5,4,4],['Kyoto',4,3,3],['Osaka',2,3,2],['Kanazawa',1,'—',2],['Hakone',1,'—','—'],['Takayama','—',2,'—'],['Kawaguchiko (Fuji)','—',1,'—'],['Valle di Kiso','—','—',2]];
@@ -252,14 +341,19 @@ document.getElementById('nt').innerHTML=NT.map(r=>`<tr>${r.map((x,i)=>`<td${i?' 
 
 const CAT=[['Shirakawa-go',1,1,1],['Notte in onsen o ryokan',1,1,1],['Fushimi Inari',1,1,1],['Higashiyama: Kiyomizu-dera, Sannenzaka e Ninenzaka, Gion',1,1,1],['Arashiyama: bambù e Tenryu-ji',1,1,1],['Nara',1,1,1],['Universal Studios',1,1,1],
  ['Shinjuku',1,1,0],['Shibuya e Shibuya Sky',1,1,0],['Meiji Jingu',1,1,0],['Asakusa, Ueno, Akihabara',1,1,0],['Ginza',1,1,0],['Nikko',1,0,1],['Fuji: Kawaguchiko e Chureito',0,1,1],['Kanazawa',1,0,1],['Kinkaku-ji e Ryoan-ji',1,1,0],['Castello di Osaka e Dotonbori',1,1,0],
- ['Harajuku e Omotesando',0,1,0],['Tokyo Tower',0,1,0],['Shimokitazawa, ARTNIA, Square Enix Cafe, Luida’s Bar, Ginza Sony Park',1,0,0],['Hakone',1,0,0],['Kamakura ed Enoshima',1,0,0],['Takayama',0,1,0],['Castello di Matsumoto',0,1,0],['Valle di Kiso e Nakasendo',0,0,1],['Cerimonia del tè',0,1,0],['Castello Nijo e Uji',1,0,0],['Shinsaibashi',0,1,0],['Kuromon, Shinsekai, Den Den Town, Umeda Sky',1,0,0]];
-const lvl=n=>['','Uno','Due','Tutti'][n];
+ ['Harajuku e Omotesando',0,1,0],['Tokyo Tower',0,1,0],['Shimokitazawa, ARTNIA, Square Enix Cafe, Luida’s Bar, Ginza Sony Park',1,0,0],['Hakone',1,0,0],['Kamakura ed Enoshima',1,0,0],['Takayama',0,1,0],['Castello di Matsumoto',0,1,0],['Valle di Kiso e Nakasendo',0,0,1],['Cerimonia del tè',0,1,0],['Castello Nijo e Uji',1,0,0],['Shinsaibashi',0,1,0],['Kuromon, Shinsekai, Den Den Town, Umeda Sky',1,0,0],['Ine no Funaya e Amanohashidate',0,0,0]];
+const lvl=n=>['Nuova proposta','Uno','Due','Tutti'][n];
 document.getElementById('cat').innerHTML=CAT.map(([a,d,p,f])=>`<tr><td>${esc(a)}</td><td class="c ok-dav">${d?'✓':''}</td><td class="c ok-pie">${p?'✓':''}</td><td class="c ok-fog">${f?'✓':''}</td><td>${lvl(d+p+f)}</td></tr>`).join('');
 
 /* mappa del percorso */
 const P={Tokyo:[35.68,139.76],Nikko:[36.75,139.60],Fuji:[35.50,138.76],Kamakura:[35.32,139.55],Kanazawa:[36.56,136.65],'Shirakawa-go':[36.26,136.91],Takayama:[36.14,137.25],Matsumoto:[36.24,137.97],Kiso:[35.58,137.60],Kyoto:[35.01,135.77],Nara:[34.68,135.83],Osaka:[34.69,135.50]};
-const ROUTE=['Tokyo','Kanazawa','Shirakawa-go','Takayama','Matsumoto','Kiso','Kyoto','Nara','Osaka'];
+const ROUTEA=['Tokyo','Matsumoto','Kiso','Kanazawa','Shirakawa-go','Takayama','Kyoto','Nara','Osaka'];
+const ROUTEB=['Tokyo','Matsumoto','Kiso','Takayama','Shirakawa-go','Kanazawa','Kyoto','Nara','Osaka'];
+const ROUTED=['Tokyo','Kanazawa','Shirakawa-go','Takayama','Matsumoto','Kiso','Kyoto','Nara','Osaka'];
+const ROUTEC=['Tokyo','Kanazawa','Shirakawa-go','Kyoto','Nara','Osaka'];
+let ROUTE=ROUTEA;
 const TRIPS=['Nikko','Fuji','Kamakura'];
+const SLEEPC={Tokyo:'5 notti',Kanazawa:'2',Kyoto:'3',Osaka:'2'};
 const SLEEP={Tokyo:'4 notti',Kanazawa:'1',Takayama:'1',Kiso:'2',Kyoto:'3',Osaka:'2'};
 const LBL={Tokyo:[-6,-16,'end'],Kanazawa:[-12,-10,'end'],'Shirakawa-go':[-12,6,'end'],Takayama:[12,16,'start'],Matsumoto:[12,-8,'start'],Kiso:[12,18,'start'],Kyoto:[-12,-10,'end'],Nara:[12,14,'start'],Osaka:[0,28,'middle'],Nikko:[10,-8,'start'],Fuji:[-9,5,'end'],Kamakura:[0,22,'middle']};
 const s=document.getElementById('map'),fig=document.getElementById('mapfig');
@@ -271,13 +365,16 @@ const draw=()=>{
  const ox=(w-(x1-x0)*k)/2,oy=(h-(y1-y0)*1.2*k)/2;
  const xy=n=>[ox+(P[n][1]-x0)*k,oy+(y1-P[n][0])*1.2*k];
  const pts=ROUTE.map(xy);
- const path='M'+pts.map(p=>p.map(v=>v.toFixed(1)).join(',')).join('L');
+ const ctl=(la,lo)=>[ox+(lo-x0)*k,oy+(y1-la)*1.2*k];
+ let path='M'+pts[0].map(v=>v.toFixed(1)).join(',');
+ for(let i=1;i<pts.length;i++){const p=pts[i].map(v=>v.toFixed(1)).join(',');
+  if(ROUTE[i-1]==='Kiso'&&ROUTE[i]==='Kanazawa'){const c=ctl(35.35,136.25).map(v=>v.toFixed(1)).join(',');path+='Q'+c+' '+p}else path+='L'+p}
  let out=`<g fill="none" stroke-linecap="round" stroke-linejoin="round">`;
  out+=TRIPS.map(t=>{const[a,b]=xy('Tokyo'),[c,d]=xy(t);return`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="#d7262e" stroke-width="3" stroke-dasharray="2 7" opacity=".8"/>`}).join('');
  out+=`<path id="route" d="${path}" stroke="#d7262e" stroke-width="${small?7:9}"/></g>`;
  const fs=small?12:14;
  for(const n of [...ROUTE,...TRIPS]){
-  const[x,y]=xy(n),sl=SLEEP[n],trip=TRIPS.includes(n),r=sl?(small?8:10):(trip?5:6),[dx,dy,anc]=LBL[n];
+  const[x,y]=xy(n),sl=(VER==='c'?SLEEPC:SLEEP)[n],trip=TRIPS.includes(n),r=sl?(small?8:10):(trip?5:6),[dx,dy,anc]=LBL[n];
   out+=`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--bg)" stroke="${trip?'#d7262e':'var(--ink)'}" stroke-width="${sl?4:3}"/>`;
   out+=`<text x="${x+dx}" y="${y+dy}" text-anchor="${anc}" font-size="${fs}" font-weight="${sl?900:500}" fill="var(--ink)" paint-order="stroke" stroke="var(--soft)" stroke-width="4">${n}${sl&&!small?` · ${sl}`:''}</text>`;
  }
@@ -286,22 +383,23 @@ const draw=()=>{
  const r=s.querySelector('#route');if(r){r.style.setProperty('--len',Math.ceil(r.getTotalLength()))}
 };
 const ro=new ResizeObserver(draw);ro.observe(fig);
+document.querySelectorAll('.vsw button').forEach(b=>b.addEventListener('click',()=>{VER=b.dataset.v;document.querySelectorAll('.vsw button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));ROUTE=VER==='b'?ROUTEB:VER==='c'?ROUTEC:VER==='d'?ROUTED:ROUTEA;renderDays();renderNI();draw();}));
 const ST=[['Uguale','var(--s0)'],['Ritoccato','var(--s1)'],['Diverso','var(--s2)']];
 const FIN=[
- ['dom 10 ott','Tokyo','Arrivo. Shinjuku: Tocho al tramonto, Kabukicho, cena a Omoide Yokocho. Facoltativo ARTNIA (Davide)'],
- ['lun 11 ott','Tokyo','Asakusa all’alba, Ueno e Tokyo National Museum, Ginza e Ginza Sony Park, Akihabara. Sera in parallelo: Tokyo Tower (Sara) o Luida’s Bar (Davide)'],
- ['mar 12 ott','Tokyo','Meiji Jingu. Poi in parallelo: Harajuku, Omotesando, Shibuya e Shibuya Sky (Sara) o Kamakura ed Enoshima (Davide)'],
- ['mer 13 ott','Tokyo','Gita in parallelo: Fuji, Kawaguchiko e Chureito (Sara) o Nikko (Davide)'],
- ['gio 14 ott','Kanazawa','Shinkansen per Kanazawa (2h30). Higashi Chaya, mercato Omicho, Kenroku-en, castello, quartiere dei samurai'],
- ['ven 15 ott','Takayama, ryokan con onsen','Bus per Shirakawa-go, visita, bus per Takayama. Onsen e cena con manzo di Hida'],
- ['sab 16 ott','Valle di Kiso','Mercato del mattino e centro di Takayama, sake; bus per Matsumoto e castello; treno per la Valle di Kiso'],
- ['dom 17 ott','Valle di Kiso','Nakasendo a piedi da Magome a Tsumago; pomeriggio in villa'],
- ['lun 18 ott','Kyoto','Treno per Kyoto via Nagoya. Fushimi Inari al tramonto'],
- ['mar 19 ott','Kyoto','Kiyomizu-dera, Sannenzaka e Ninenzaka, Gion, Pontocho. Pomeriggio in parallelo: cerimonia del tè (Sara) o castello Nijo (Davide)'],
- ['mer 20 ott','Kyoto','Arashiyama: bambù e Tenryu-ji; Kinkaku-ji e Ryoan-ji'],
- ['gio 21 ott','Osaka','Facoltativo Uji (Davide). Nara, treno per Osaka, sera a Dotonbori e Shinsaibashi'],
- ['ven 22 ott','Osaka','Universal Studios'],
- ['sab 23 ott','—','Castello di Osaka. Prima del volo: Shinsaibashi (Sara) o Kuromon e Den Den Town (Davide)']
+ ['','Tokyo','Arrivo. Shinjuku: Tocho al tramonto, Kabukicho, cena a Omoide Yokocho. Facoltativo ARTNIA (Davide)'],
+ ['','Tokyo','Asakusa all’alba, Ueno e Tokyo National Museum, Ginza e Ginza Sony Park, Akihabara. Sera in parallelo: Tokyo Tower (Sara) o Luida’s Bar (Davide)'],
+ ['','Tokyo','Meiji Jingu. Poi in parallelo: Harajuku, Omotesando, Shibuya e Shibuya Sky (Sara) o Kamakura ed Enoshima (Davide)'],
+ ['','Tokyo','Gita in parallelo: Fuji, Kawaguchiko e Chureito (Sara) o Nikko (Davide)'],
+ ['','Valle di Kiso','Treno per Matsumoto e castello; treno per la Valle di Kiso'],
+ ['','Valle di Kiso','Nakasendo a piedi da Magome a Tsumago; pomeriggio in villa'],
+ ['','Kanazawa','Treno per Kanazawa (~3h30–4h). Kenroku-en, castello, Higashi Chaya al tramonto'],
+ ['','Takayama, ryokan con onsen','Mattina a Kanazawa; bus per Shirakawa-go, visita, bus per Takayama. Onsen e cena con manzo di Hida'],
+ ['','Kyoto','Mercato del mattino a Takayama; treno per Kyoto. Cerimonia del tè a Gion, tutti insieme; Fushimi Inari al tramonto'],
+ ['','Kyoto','Kiyomizu-dera, Sannenzaka e Ninenzaka, Gion, Pontocho. Pomeriggio facoltativo: castello Nijo (Davide); oppure tutto il giorno Ine no Funaya e Amanohashidate (nuova proposta)'],
+ ['','Kyoto','Arashiyama: bambù e Tenryu-ji; Kinkaku-ji e Ryoan-ji'],
+ ['','Osaka','Facoltativo Uji (Davide). Nara, treno per Osaka, sera a Dotonbori e Shinsaibashi'],
+ ['','Osaka','Universal Studios'],
+ ['','—','Castello di Osaka. Prima del volo: Shinsaibashi (Sara) o Kuromon e Den Den Town (Davide)']
 ];
 const V={
  davide:{name:'Davide',col:'var(--dav)',label:'Nel tuo itinerario',
@@ -312,11 +410,11 @@ const V={
    ['Meiji Jingu, Shibuya, Shimokitazawa, Shibuya Sky',2,'Arriva in anticipo il tuo giorno 3 (Asakusa, Ueno, Ginza, Akihabara, Luida’s Bar). La Skytree facoltativa non c’è più.'],
    ['Asakusa, Ueno, Ginza Sony Park, Akihabara, Luida’s Bar',2,'Meiji Jingu dal tuo giorno 2 e, in parallelo, Kamakura ed Enoshima dal tuo giorno 6. Shimokitazawa esce; Shibuya Sky resta solo per l’altro gruppo. Rientrando a Shinjuku la sera c’è tempo per la cena al Square Enix Cafe del tuo giorno 6.'],
    ['Nikko',0,'Uguale, come una delle due gite in parallelo.'],
-   ['Hakone, notte in ryokan',2,'Hakone esce: l’onsen si fa a Takayama. Al suo posto Kanazawa, che era il tuo giorno 7.'],
-   ['Hakone → Kamakura ed Enoshima → Tokyo; cena al Square Enix Cafe',2,'Shirakawa-go (era il tuo giorno 8) e notte a Takayama, nuova. Kamakura ed Enoshima sono passati al giorno 3.'],
-   ['Kanazawa',2,'Nuovo: Takayama, castello di Matsumoto e arrivo nella Valle di Kiso.'],
-   ['Shirakawa-go e Gokayama → Kyoto',2,'Nuovo: il Nakasendo da Magome a Tsumago. Gokayama non c’è più.'],
-   ['Arashiyama, Kinkaku-ji, Ryoan-ji',2,'Arrivo a Kyoto e Fushimi Inari al tramonto (era il tuo giorno 12). Arashiyama passa al giorno 11.'],
+   ['Hakone, notte in ryokan',2,'Hakone esce: l’onsen si fa a Takayama. Al suo posto il castello di Matsumoto e la Valle di Kiso, nuovi.'],
+   ['Hakone → Kamakura ed Enoshima → Tokyo; cena al Square Enix Cafe',2,'Nuovo: il Nakasendo da Magome a Tsumago. Kamakura ed Enoshima sono passati al giorno 3.'],
+   ['Kanazawa',1,'Kanazawa resta il giorno 7, ma si arriva dalla Valle di Kiso verso le 13: un pomeriggio più la mattina dopo.'],
+   ['Shirakawa-go e Gokayama → Kyoto',1,'Shirakawa-go uguale, ma poi si prosegue per Takayama e si dorme lì. Gokayama non c’è più.'],
+   ['Arashiyama, Kinkaku-ji, Ryoan-ji',2,'Takayama la mattina, poi Kyoto: cerimonia del tè (nuova) e Fushimi Inari al tramonto (era il tuo giorno 12). Arashiyama passa al giorno 11.'],
    ['Higashiyama, Nishiki, Gion e Pontocho',1,'Quasi uguale; il castello Nijo (tuo giorno 12) entra come opzione del pomeriggio.'],
    ['Nara',2,'Arashiyama, Kinkaku-ji e Ryoan-ji, che erano il tuo giorno 9. Nara passa al giorno 12.'],
    ['Nijo (facoltativo), Fushimi Inari, Uji → Osaka',1,'Si va comunque a Osaka. Uji resta come mattina facoltativa, poi Nara (era il tuo giorno 11) e Dotonbori la sera.'],
@@ -325,19 +423,19 @@ const V={
   ],
   gone:['Hakone e la notte in ryokan lì (l’onsen è a Takayama)','Shimokitazawa','Tokyo Skytree (era facoltativa)','Gokayama (Ainokura)','Uji come pomeriggio pieno con Byodo-in e matcha: resta una mattina facoltativa','Shinsekai e Umeda Sky Building','Cena al Square Enix Cafe di Shinjuku: non è nel programma, ma si incastra la sera del giorno 3']},
  sara:{name:'Sara',col:'var(--pie)',label:'Nell’itinerario di Sara',
-  sum:['L’itinerario di Sara va da Osaka a Tokyo; qui il confronto segue i giorni dell’itinerario unico e indica in quale tuo giorno c’era la stessa cosa. Se il gruppo sceglierà di arrivare a Osaka, l’ordine tornerà simile al tuo.','Restano Shirakawa-go, Takayama, Matsumoto, il Fuji con Chureito, tutta Kyoto, Nara, USJ e i quartieri di Tokyo; Harajuku, Tokyo Tower e la cerimonia del tè sono opzioni in parallelo.','Il Fuji diventa una gita in giornata: niente notte a Kawaguchiko. Takayama scende da 2 notti a 1.','Entrano Kanazawa e due notti nella Valle di Kiso con il Nakasendo.'],
+  sum:['L’itinerario di Sara va da Osaka a Tokyo; qui il confronto segue i giorni dell’itinerario unico e indica in quale tuo giorno c’era la stessa cosa. Se il gruppo sceglierà di arrivare a Osaka, l’ordine tornerà simile al tuo.','Restano Shirakawa-go, Takayama, Matsumoto, il Fuji con Chureito, tutta Kyoto, Nara, USJ e i quartieri di Tokyo; Harajuku e Tokyo Tower sono opzioni in parallelo; la cerimonia del tè si fa tutti insieme.','Il Fuji diventa una gita in giornata: niente notte a Kawaguchiko. Takayama scende da 2 notti a 1.','Entrano Kanazawa e due notti nella Valle di Kiso con il Nakasendo.'],
   nights:[['Osaka',3,2],['Kyoto',3,3],['Takayama',2,1],['Kawaguchiko',1,0],['Tokyo',4,4],['Kanazawa',0,1],['Valle di Kiso',0,2]],
   days:[
    ['Giorni 11 e 14: Shinjuku, shopping',1,'Shinjuku arriva al primo giorno, la sera dell’arrivo.'],
    ['Giorno 12: Asakusa, Ueno, Akihabara · giorno 13: Ginza e Tokyo Tower',1,'Stesse cose in un giorno solo; Tokyo Tower è l’opzione della sera.'],
    ['Giorno 13: Meiji Jingu, Harajuku, Omotesando · giorno 11: Shibuya e Shibuya Sky',1,'Tutto in un giorno: Meiji Jingu insieme, poi la tua opzione Harajuku, Omotesando, Shibuya e Shibuya Sky.'],
    ['Giorni 9–10: notte a Kawaguchiko, giro del lago in bici, pagoda Chureito',1,'Il Fuji resta come gita in giornata da Tokyo, senza notte a Kawaguchiko; il giro in bici si fa solo se avanza tempo.'],
+   ['Giorno 9: castello di Matsumoto',1,'Matsumoto resta, sulla strada da Tokyo alla Valle di Kiso.'],
+   ['—',2,'Nuovo: il Nakasendo da Magome a Tsumago.'],
    ['—',2,'Nuovo: Kanazawa.'],
    ['Giorno 8: Shirakawa-go · giorno 7: Takayama, manzo di Hida',1,'Shirakawa-go uguale; si arriva da Kanazawa invece che da Takayama. Una sola notte a Takayama, in ryokan con onsen.'],
-   ['Giorno 7: centro di Takayama e sake · giorno 9: castello di Matsumoto',1,'Takayama e Matsumoto restano, nello stesso giorno; poi Valle di Kiso invece di Kawaguchiko.'],
-   ['—',2,'Nuovo: il Nakasendo da Magome a Tsumago.'],
-   ['Giorno 5: Fushimi Inari di mattina presto',1,'Fushimi Inari al tramonto invece che all’alba.'],
-   ['Giorni 4–5: Gion, Ninenzaka e Sannenzaka, Kiyomizu-dera, cerimonia del tè',0,'Uguale; la cerimonia del tè è la tua opzione del pomeriggio.'],
+   ['Giorno 7: centro di Takayama e sake · giorno 5: Fushimi Inari e cerimonia del tè',1,'Mercato e centro di Takayama la mattina, poi Kyoto: cerimonia del tè con tutto il gruppo e Fushimi Inari al tramonto invece che all’alba.'],
+   ['Giorni 4–5: Gion, Ninenzaka e Sannenzaka, Kiyomizu-dera',0,'Uguale; la cerimonia del tè si fa il giorno prima.'],
    ['Giorno 6: Kinkaku-ji, Ryoan-ji, Arashiyama, Tenryu-ji',0,'Uguale, ma senza Nara nello stesso giorno: ora c’è più tempo.'],
    ['Giorno 6: Nara · giorno 2: Dotonbori e Shinsaibashi',1,'Nara ha mezza giornata tutta sua, sulla strada per Osaka; Dotonbori e Shinsaibashi la sera.'],
    ['Giorno 3: Universal Studios',0,'Uguale.'],
@@ -345,25 +443,25 @@ const V={
   ],
   gone:['La notte a Kawaguchiko e l’onsen lì (l’onsen è a Takayama)','Il giro del lago Kawaguchiko in bici, se la gita in giornata non basta','La seconda notte a Takayama','La terza notte a Osaka','Il giorno libero a Tokyo']},
  michele:{name:'Michele',col:'var(--fog)',label:'Nell’itinerario di Michele',
-  sum:['Le date e le città sono quasi identiche: cambia solo la notte del 15 ottobre, a Takayama invece che a Kanazawa.','La villa nella Valle di Kiso (16–18 ottobre), Kyoto e Osaka restano con le stesse date.','I giorni a Tokyo e a Osaka, che nell’itinerario di Michele erano liberi, ora hanno un programma; Nikko e il Fuji sono le due gite in parallelo del giorno 4.'],
+  sum:['Le città sono le stesse, ma cambia l’ordine della parte centrale: dopo Tokyo si va nella Valle di Kiso (5ª e 6ª notte), poi Kanazawa (7ª) e Takayama (8ª), che sostituisce la seconda notte a Kanazawa.','Tokyo, Kyoto e Osaka restano nelle stesse notti. La villa nella Valle di Kiso passa dalla 7ª e 8ª notte alla 5ª e 6ª: se è già prenotata e non rimborsabile, va verificato.','I giorni a Tokyo e a Osaka, che nell’itinerario di Michele erano liberi, ora hanno un programma; Nikko e il Fuji sono le due gite in parallelo del giorno 4.'],
   nights:[['Tokyo',4,4],['Kanazawa',2,1],['Takayama',0,1],['Valle di Kiso',2,2],['Kyoto',3,3],['Osaka',2,2]],
   days:[
    ['Arrivo a Tokyo',1,'Uguale, con il programma della sera a Shinjuku.'],
    ['Tokyo',1,'Riempito: Asakusa, Ueno, Ginza, Akihabara.'],
    ['Tokyo',1,'Riempito: Meiji Jingu, poi Harajuku e Shibuya o Kamakura ed Enoshima.'],
    ['Tokyo, oppure gita a Nikko, oppure gita al Fuji',0,'Uguale: Nikko e Fuji sono le due gite in parallelo.'],
-   ['Treno Tokyo–Kanazawa e visita di Kanazawa',0,'Uguale.'],
-   ['Escursione a Shirakawa-go, notte a Kanazawa',1,'Shirakawa-go uguale, ma dopo si prosegue in bus per Takayama e si dorme lì, in ryokan con onsen.'],
-   ['Kanazawa → Magome o Tsumago',1,'Stessa destinazione, partendo da Takayama: centro storico la mattina, poi Matsumoto e castello lungo la strada.'],
-   ['Nakasendo, la via dei samurai',0,'Uguale.'],
-   ['Magome/Tsumago → Kyoto, Fushimi Inari al tramonto',0,'Uguale.'],
-   ['Kyoto: giro della città, Sannenzaka, Ninenzaka, Gion',0,'Uguale, più Pontocho la sera e un’opzione nel pomeriggio (cerimonia del tè o castello Nijo).'],
+   ['Treno Tokyo–Kanazawa e visita di Kanazawa',2,'Si va prima nella Valle di Kiso, passando dal castello di Matsumoto.'],
+   ['Escursione a Shirakawa-go, notte a Kanazawa',2,'Il Nakasendo, che era il tuo giorno 8.'],
+   ['Kanazawa → Magome o Tsumago',2,'Al contrario: dalla Valle di Kiso a Kanazawa, con la visita della città nel pomeriggio.'],
+   ['Nakasendo, la via dei samurai',2,'Mattina a Kanazawa, Shirakawa-go (era il tuo giorno 6) e notte a Takayama in ryokan con onsen.'],
+   ['Magome/Tsumago → Kyoto, Fushimi Inari al tramonto',1,'Si arriva a Kyoto da Takayama invece che da Kiso; in più la cerimonia del tè prima di Fushimi Inari.'],
+   ['Kyoto: giro della città, Sannenzaka, Ninenzaka, Gion',0,'Uguale, più Pontocho la sera e il castello Nijo facoltativo nel pomeriggio.'],
    ['Kyoto: Nara e Arashiyama',1,'Solo Arashiyama, con Kinkaku-ji e Ryoan-ji; Nara passa al giorno dopo.'],
    ['Treno Kyoto–Osaka e Osaka',1,'Nara sulla strada per Osaka, poi Dotonbori e Shinsaibashi la sera.'],
    ['Universal Studios',0,'Uguale.'],
    ['Partenza per Milano',1,'Uguale, con il castello di Osaka la mattina prima del volo.']
   ],
-  gone:['La seconda notte a Kanazawa: la prenotazione 14–16 ottobre diventa 14–15, e la notte del 15 è a Takayama']}
+  gone:['La seconda notte a Kanazawa, sostituita da una notte a Takayama']}
 };
 
 const xmain=document.getElementById('xmain');
